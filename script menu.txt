@@ -1,0 +1,7 @@
+-- this script created at https://lambloxfruitscript.vercel.app/
+getgenv().ScriptTitle = "IceBear hub"
+getgenv().ScriptSubTitle = "By @nghiadepzai"
+getgenv().ScriptImage = "https://i.ibb.co/7JmLTGMN/images-1-removebg-preview.png"
+getgenv().ScriptAuthorName = "nghiadepzai"
+getgenv().ScriptAuthorSubTitle = "Author Info"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
